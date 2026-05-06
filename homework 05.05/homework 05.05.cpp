@@ -17,5 +17,5 @@ int main()
 	c.show();
 	Namespace1::Class_4 d;
 	d.show();
-
+	return 0;
 }
